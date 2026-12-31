@@ -18,8 +18,6 @@ A free Windows app for your osu!(stable) beatmap collections.
 2. Run it. It adds Map Collector to the Start menu and, if you want, to the desktop. No administrator needed.
 3. To remove it, use **Installed apps** in Windows Settings. Your settings and backups in `%LOCALAPPDATA%\MapCollector` are kept.
 
-Prefer no installer? Download `MapCollector.zip`, extract everything into its own folder and run `MapCollector.exe`.
-
 Needs Windows 10 or 11 (64-bit) with the Microsoft Edge WebView2 Runtime.
 The app is not code signed, so Windows SmartScreen may warn you the first time.
 
